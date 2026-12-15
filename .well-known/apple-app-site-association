@@ -1,0 +1,4 @@
+{ "applinks": { "details": [
+  { "appIDs": ["DR5UK2NUJ3.com.hungrymosslings.app"], "components": [ { "/": "/join/*" } ] },
+  { "appIDs": ["DR5UK2NUJ3.com.mossfolk.app.dev"], "components": [ { "/": "/dev/join/*" } ] }
+] } }
