@@ -1,0 +1,11 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.hungrymosslings.app",
+    "sha256_cert_fingerprints": [
+      "A3:38:34:89:66:45:5B:55:96:30:A7:69:12:7F:FD:23:C8:EE:3B:F1:86:04:69:E3:56:35:01:4F:86:B9:18:4F",
+      "13:BB:F4:D0:A2:0B:44:5A:BA:63:18:1C:4A:C0:0E:D6:C3:16:9F:F0:6B:F1:6B:32:9B:76:3F:D7:EA:60:4A:DA"
+    ]
+  }
+}]
