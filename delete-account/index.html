@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Delete your account — Hungry Mosslings</title>
+<style>
+:root { --bg:#f7f4ec; --ink:#2b2a26; --muted:#6b675c; --line:#d9d2c0; --link:#3d6b3a; }
+@media (prefers-color-scheme: dark) { :root { --bg:#1c1d1a; --ink:#ebe7dc; --muted:#a7a294; --line:#3a3b35; --link:#9ccc8f; } }
+html { background:var(--bg); color:var(--ink); }
+body { margin:0 auto; max-width:46rem; padding:2rem 16px 4rem; font:16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+h1 { font-size:1.7rem; line-height:1.25; margin:0 0 1rem; }
+h2 { font-size:1.15rem; margin:2.2rem 0 .6rem; padding-top:.8rem; border-top:1px solid var(--line); }
+p.meta { margin:.2rem 0; color:var(--muted); }
+nav { margin:0 0 1.5rem; font-size:.95rem; }
+nav a { margin-right:1rem; }
+footer { margin-top:3rem; padding-top:1rem; border-top:1px solid var(--line); color:var(--muted); font-size:.9rem; }
+.lead { font-size:1.15rem; }
+a { color:var(--link); }
+.t { overflow-x:auto; margin:1rem 0; }
+table { border-collapse:collapse; width:100%; font-size:.93rem; }
+th, td { text-align:left; vertical-align:top; padding:.5rem .6rem; border-bottom:1px solid var(--line); }
+th { font-weight:600; }
+.code { font-size:2.6rem; letter-spacing:.3em; font-weight:700; margin:1rem 0; user-select:all; -webkit-user-select:all; }
+a.button { display:inline-block; padding:.7rem 1.2rem; border:1px solid var(--link); border-radius:.5rem; text-decoration:none; }
+[hidden] { display:none !important; }
+.ways { display:flex; flex-wrap:wrap; gap:.75rem; margin:1.2rem 0; }
+.in { display:inline-flex; align-items:center; justify-content:center; gap:.6rem; min-width:16rem; height:48px; padding:0 1.2rem; border-radius:24px; font:600 17px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; cursor:pointer; }
+.in-apple { background:#000; color:#fff; border:1px solid #fff; }
+.a { width:31px; height:44px; margin:0 -.6rem 0 0; background:url(data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHN2ZyB3aWR0aD0iMzFweCIgaGVpZ2h0PSI0NHB4IiB2aWV3Qm94PSIwIDAgMzEgNDQiIHZlcnNpb249IjEuMSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB4bWxuczp4bGluaz0iaHR0cDovL3d3dy53My5vcmcvMTk5OS94bGluayI+CiAgICA8IS0tIEdlbmVyYXRvcjogU2tldGNoIDYxICg4OTU4MSkgLSBodHRwczovL3NrZXRjaC5jb20gLS0+CiAgICA8dGl0bGU+TGVmdCBXaGl0ZSBMb2dvIE1lZGl1bTwvdGl0bGU+CiAgICA8ZGVzYz5DcmVhdGVkIHdpdGggU2tldGNoLjwvZGVzYz4KICAgIDxnIGlkPSJMZWZ0LVdoaXRlLUxvZ28tTWVkaXVtIiBzdHJva2U9Im5vbmUiIHN0cm9rZS13aWR0aD0iMSIgZmlsbD0ibm9uZSIgZmlsbC1ydWxlPSJldmVub2RkIj4KICAgICAgICA8cmVjdCBpZD0iUmVjdGFuZ2xlIiBmaWxsPSIjMDAwMDAwIiB4PSIwIiB5PSIwIiB3aWR0aD0iMzEiIGhlaWdodD0iNDQiPjwvcmVjdD4KICAgICAgICA8cGF0aCBkPSJNMTUuNzA5OTQ5MSwxNC44ODQ2MTU0IEMxNi41Njc1NDYxLDE0Ljg4NDYxNTQgMTcuNjQyNTYyLDE0LjMwNDgzMTUgMTguMjgyNzQsMTMuNTMxNzg2NCBDMTguODYyNTIzOCwxMi44MzEyMTQyIDE5LjI4NTI4MjksMTEuODUyODI5IDE5LjI4NTI4MjksMTAuODc0NDQzNyBDMTkuMjg1MjgyOSwxMC43NDE1NzY2IDE5LjI3MzIwNDEsMTAuNjA4NzA5NSAxOS4yNDkwNDY0LDEwLjUgQzE4LjI5NDgxODgsMTAuNTM2MjM2NSAxNy4xNDczMjk5LDExLjE0MDE3OCAxNi40NTg4MzY2LDExLjk0OTQ1OTYgQzE1LjkxNTI4OTMsMTIuNTY1NDggMTUuNDIwMDU3MiwxMy41MzE3ODY0IDE1LjQyMDA1NzIsMTQuNTIyMjUwNSBDMTUuNDIwMDU3MiwxNC42NjcxOTY0IDE1LjQ0NDIxNDksMTQuODEyMTQyNCAxNS40NTYyOTM3LDE0Ljg2MDQ1NzcgQzE1LjUxNjY4NzksMTQuODcyNTM2NiAxNS42MTMzMTg1LDE0Ljg4NDYxNTQgMTUuNzA5OTQ5MSwxNC44ODQ2MTU0IFogTTEyLjY5MDI0MTYsMjkuNSBDMTMuODYxODg4MSwyOS41IDE0LjM4MTI3NzgsMjguNzE0ODc2IDE1Ljg0MjgxNjMsMjguNzE0ODc2IEMxNy4zMjg1MTI0LDI4LjcxNDg3NiAxNy42NTQ2NDA4LDI5LjQ3NTg0MjMgMTguOTU5MTU0NSwyOS40NzU4NDIzIEMyMC4yMzk1MTA1LDI5LjQ3NTg0MjMgMjEuMDk3MTA3NCwyOC4yOTIxMTcgMjEuOTA2Mzg5MSwyNy4xMzI1NDkzIEMyMi44MTIzMDEzLDI1LjgwMzg3NzkgMjMuMTg2NzQ1MSwyNC40OTkzNjQzIDIzLjIxMDkwMjcsMjQuNDM4OTcwMSBDMjMuMTI2MzUwOSwyNC40MTQ4MTI1IDIwLjY3NDM0ODQsMjMuNDEyMjY5NSAyMC42NzQzNDg0LDIwLjU5NzkwMjEgQzIwLjY3NDM0ODQsMTguMTU3OTc4NCAyMi42MDY5NjEyLDE3LjA1ODgwNDggMjIuNzE1NjcwNywxNi45NzQyNTMgQzIxLjQzNTMxNDcsMTUuMTM4MjcwOCAxOS40OTA2MjMsMTUuMDg5OTU1NSAxOC45NTkxNTQ1LDE1LjA4OTk1NTUgQzE3LjUyMTc3MzcsMTUuMDg5OTU1NSAxNi4zNTAxMjcxLDE1Ljk1OTYzMTMgMTUuNjEzMzE4NSwxNS45NTk2MzEzIEMxNC44MTYxMTU3LDE1Ljk1OTYzMTMgMTMuNzY1MjU3NSwxNS4xMzgyNzA4IDEyLjUyMTEzOCwxNS4xMzgyNzA4IEMxMC4xNTM2ODcyLDE1LjEzODI3MDggNy43NSwxNy4wOTUwNDEzIDcuNzUsMjAuNzkxMTYzNCBDNy43NSwyMy4wODYxNDExIDguNjQzODMzNDQsMjUuNTEzOTg2IDkuNzQzMDA2OTksMjcuMDg0MjMzOSBDMTAuNjg1MTU1OCwyOC40MTI5MDUzIDExLjUwNjUxNjIsMjkuNSAxMi42OTAyNDE2LDI5LjUgWiIgaWQ9Iu+jvyIgZmlsbD0iI0ZGRkZGRiIgZmlsbC1ydWxlPSJub256ZXJvIj48L3BhdGg+CiAgICA8L2c+Cjwvc3ZnPg==) center/contain no-repeat; }
+.in-google { background:#fff; color:#1f1f1f; border:1px solid #747775; }
+.g { width:20px; height:20px; background:url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFAAAABQCAIAAAABc2X6AAATeklEQVR4nNWceZAdxX3Hf7/umfdW0l7oXAmxu0hYXF5xWJgYI5HgAlMFRI4BQ5Asyg7loig7FMT/5CgnKTsVJ0WlQoAQDCkfUMZVRlw2wRhXuAQp4gSLXQgqLmlX1y6S0K5Wu++9OfqX+v26e2be2xVIq9XVtIZ+8+bNzGe+v/71r49ZJCI4cmloED54j3YOweb3aXAQhwYBAYaG+CsiQISZs6C5GTs6aFYzLFmKS5fC0tNgQceRuyOcfuCx/fDKBtPbC70bGRjRsQkk2o98Zb/ffQQgOQYQFi7E5edQz3K86PMwa9ZxDNy70Tz0E3j/PWZ2p/c82fUar+8ehCuA8juR+VHB5y7Cyy6Dz114PAGP7acn1sPj62n/frnRjzthrrCUC4d6eVFxJkAVEO+Ujws64MbrsecsmD/vmAKP7aenHqXHH4X9Y2KQxNuG8xVFljKT1Rm219nRalcAKahAyqL5ggV4w5fhC6uODTA9/x/0wD0O1QAYa4dMXYeHhUvIh/wpOE4rr+KPzCYZA0CNqElpZNtGUVv+zZ8HN3xpytg4FeBdO+nev4M3N4JBSpFRjRVWMbkDoEmkzvyWrbe8T/ENWA1ZWwVKcwEDVlgFaJ+FOyUBGNkSXLoSbrwG5s8/8sDP/ox+/u8wuh+M8sDCycYsmWE8dvHkwskK50bO0jm7UJkBc5YKrJEUPx4+hjwtX0m2BubNgdu/CT2fPmLA46P05P3w7M8gUZBaWgVWYVK5zlwnlUPK66eTNHfUDtuaMYi8GlSIShMIc1Z17UktpEkBBTsjX3MDrFlzBIA/2kH33Q5b3mHUVEGCYDTTpkhGsFlea9JSpTOdJ7ZMdS2zWLXzVRpQIQSgSmLVVnxLmwISmMRhW6m5LKdYvRpuueUggdXB0W6Hu78GO94GTaAIlOECGlBEivhWnE+xN2fLE9tcYc2bIue9hMjus4Ij8T6LlAIkQDFv0wgo4WwS1tkkgi17nlgPr756kMDBJx+ydzv84CYY2YGB4vuyzomImdmsucxtjRFOV99sBbYU3lGLsFQXYNnsGl77W/4xOR8oOzPyTFXrt4y7IgGsXQcXXTRNwMPb4IdrYd9OCJTg+fvUVh1GYCRmto2L2LMtcxLI+nbImYLbYx8KsOFgVlcztyfXy2gzF22BbVp7E3x13UHSwicA79sGP/1jGNsOoZY7U9YXZzqQVp6WbZC/Tw3LxQdSUeScwQYaNkRRCoxBJS2TdSfMnKIxYttFz5w558z4Zbvm0Gjh44Br++DR62B8O4S2nmfi+is6qZHY0gC14iaK7SA7oKFN8gYsnop3Mhjwz1GDMRxfOCvwbVsGbOG5UDAfpr3pkGjh44D/906o9DOt80DI1+ZtmjPzd4adszVsI1XUKWPbG2+yGTwZbG5xfaChQdlDiFIdmce3Z3WPmOyj8bGHGMnadVOghQMCb7ofNv0blITWVi1n0sB4mQJZLOnVFn0lNnShtVTWJafB8nNwyVI451xoboZZzXXXev89+HAIe3vhjV744H3XFDkXUGzfCs78qzdx1Z1Swkna4bEB+NUlUBnlxjZWHGZw1lyOXIFiJV/pwlZyqjga4ZYZYEYLrr4WL7viEDr0Q0Pw8E+gt1fEt/7J3mahgrCXmiItTA684UoYeoVpU0uFTBILFW9RtppihUyuHTAXmJkSBTNa8crrcPV1jWIefHriMXhsPXw46Gqsa8mmbskHBt7+MGy8RUIo7VAznR2wFKKMX1OskcsBxQiJxsuvh6/cPHXULA0NwkM/huee9dHl4Wp7AOBXzoCxrTZmdMAcSCovrMUW1IgzK2zLsaLWxerrfwNnnQ/TmJ5YD/fdy/KuXTflentgpzXwPYi3APfJJCvkACO2kaO0rhxX2o/yz3kz5Ahz8bLgG/8EcxbB9KYvXQM950LfRi5MR8Jc4Vo/vHkZVAbYfFKQTgKw+2GrBu+62JjFYwVQ4wpMUUhxaGafHd7yIM5ogeM+BXlx9EVItnDTYuM+7hvYCDnlkEgZ29yI8kCYEkf5/Eyo48zyugex6QSghTrgHd9j89TSEtioOCUJFW3LKubNqMxplDaIKSpq72y65q4ThRZy4OGnIO538to+kbV0Do9B5OXBFqZVxijNTg1UDEHLdT9SLdNdb48G8Mgv/CCZgGoZvrBBIkoHiGnZNxkx4wRUjLp0zrdUy8lwQiVkp5WOQG9HrmoWrxrby3GDkoajKJ2mYRKHUTwjLS2dc8Vv4ERLAW/2v+z7KIUxVKuzG6PiestDN4gGMaEworBtxffhBEwBb0Z+4foDrhNXSG4QwvbQubuUgI5NoNovKs9dAScq8NiGwtiibF0vz5e5ay4xBwapCWIVtnZPQ9BzTFIA0QDEW/MRN9eBtUNNdWqTUiZVqQphRvfMeX8AJzAwyPh+3qe3feBsj5vOI1QGdYJB2D4Nc3kb+2UgIX+k2WRpvif7VBzXsYPVxWHChsTfuaCXst+1NOHSDh6IC9ieG+S1JTcD4gYquUXiAWRNGMzqWH34wLc+HPtbzlBl5kLGy/gLP5qTjQAD3wDKuJaMn/rZDDv8x6MTfhBK9rpJEJRzrjxd//1XdEHhSR6U39oz2AEMpRDamtqmwV3FWKqTo24YpZAkEPBKOc/qJ2ryAzn85zO5Z+e8EOSDcJt2uf0BV+B89n2y5J60jB4bCJvPOHxa4PjNTqq5efDikKZ9Bq5tzMIhOwBgDzjQzeaPIFtWALad2TriyBWYffXPtDiF6TLyDIidNsBw1vQAC65kEdD7kFzx+hkNa+nuAA9VmOHwp6DG3yIPefIl1I4RyEy67tn4UZUMOx9WQiQdHPZQhrtMXSmfVG50URNmXYu35g+wE3L5EJif/6DsJP5gxXFlfuLipG5BanmG4lSMLh3ZrsJEvLzsNWwwSBsZWhNwJ5kQPQGAV3jSQ/wkUvb8ZZaWFPKkKBzFVLD2wth28TYnuFzHX3+SLAV1qJNPndqL8sQSz4vWRyOHmSaEspPsPKBJTzjCVf7iogqoqyxWYe/PsvmrxuQ6idJjTCY7YOqpqFXBixzUT+rakImq1ruGLCkodfpJOjtnVZjmtTsLE3aIKUT9MH2prknAQ/5VXvEmkDWejNyRgUfK9k3iHWW3neADirbA9KW8ATjATde1GHmL1XjMxIJvsyE/rk7h3EX5SVqZBCUiQ4Y3PBpgCFIaf2MagYvYk+53GPUV0c8v5sdMLhTW7Wxp4kIA4Sl+sUT2nZ0Ic2X7n2/NKY02Tw9lEcv+33dhGr7M4rHMCnwoVtdi5woX1kxh4VSLWnmrYMbyXFifnbTgtjxFS5RSmpBJko+S0ZemA7PY+eEs0X/jc8ji7KJumdFmkVbR7Bu8FyduX5zCCkpdAmhyTjKyfoKMMWLEJiVK7foRMgmk1eEn4fATN2+yvMu3c27RRL3dNvokr15RxoZaPdm1YNmC7LLJXuIRPGe7LqSS+Yhs3Vsqi2p4NoI46E9126Lzdh8m7w4XzR+0a65Pdz5Hz79j1Z78DMXVUkRwQTf84EYuB6DbqdQJUb+dc5FFCNZr8YS+XUgiqJQiyiIhiNPh8dEXZ7ZcAoeRFrVNEdWmndLlyRYGZW2xDE05yCL8Z05xZQm6265mV8xgdoUQJWStl2LiRVIxUQRQI6oRVIgqRNu2/y0cu7RjBN4e4l6QWKK3aLuK01cH3yXmhACnLygAY/MqYzWUzLQCKbRUI6oCVAmqABWgCsA40OC+F4b3vQjHKD3VZ0jJmhKZypR1YrZgZH2Nc1vF2HtZHXDLJUa1sd3ylALnSIStZZlpqWJoXBQeJxgn+F3/HccK+Im3YoPGoGFmNIaHD4TTjwW5OVxwrdiiNljUVgDmajxzuaAyp6elSGy4KgpXCMYBxwHGiPM44I6xN94a/JejT/v4m/HW0cSoxGCSYmqQl5syP+NJU+pQueuAYtMruiastQwX/nUkFdVua7JlSwaq2HrLzOSx0TL/5+ZvfzjeezRpt+0zd//3WKLiVMVGC7ZKGVsxOSnD2WJL3TaCfVXPBOCg5ZI0aGdaVpUiwCpBTbZVrrRQAZTaK1umVUKuHtl0/d6qjJkclXTXayP9+6upriUqSjBOMRZmJ7UYORme2eaCrA6kha20onMCMACU5/9pxJCcq0BVQCtsVbC56nraCuA4YYVUhdTO6tYHN60ZT/ywyZFMD/QNP/LucIS1RMcp5yRVccqGnVAmMmeTcrggzGg+U7DnOuDWBbfFur0GKMBOW6m91p5tGflBgJLHgVVQNdAfjL39/b4vjyf7jiht30eVv/ivrbGuJkEt0RErrCIG1mzbiYotsMFEsDlYlIpt/rDnAMBKt7cuuE28lHPL0hoxoTRIyJWZmRXvJFUT2ipxfm/sndt/d9WH1e1HiPaXA3uufuatNIhSXYt1FAst12QWOUnEsFO0nsyJTIpDp9MXwIrOujXhdR/mddyW6DZR2FZgtmr20q4+Y41R+SnUQAmqqlEQAeftlaE7ev/k5d0vTDvtPZu23PDCxj3JWKpqRsdGRSnWUp2QZtdlOVNbkzmnqXLmbdCsWaE+YZ3Wzl0/fmPz122AFXH4gTVuqzDiAm8jtnldI10DHUFYI8lQqlGpCuWaKV3esfqW7q8tapqG9wf7x8a+8dpvXxraB2moIEQTogk0BUoKymgpKwVcVqSQtOKskJQitbg1+M3NzZ+89HDD/106OPpCBCjYKG0V08bACkdC67dMGwmtMJdrUIqoPLe8+Nbuddcu/MKUUYfj2t3v9t377jvDNQQTgikjBWBCbUIUYE0BUqCNRkbVmmxBKdKCrRTof7i8+Y/OKn0y8Fhty9N9548lw54WYlA1YuCIVVWCGkQQRhTUjAUOIyjXWOEwwnJMpYiChU2LLjyp589Ovbaz6RDen3tpz5Z733/9pd2De2tEzFkmUwKWtAQmQAoVaxsqCiRr0TZAoyyzlpd/FOkvLmm676r2g32r5a2dd73cf4d0G4QZlBizikFHXt4YQlbYAZciKEe8LUVUiiGMKUggSCkwoM5q6b64/czPn3RmZ9Pczhlz24KZxWsNVPb0jW7trwy/tGfzy7sHhmNDVCJjOUtUAEYKwQSKxJ4Z0pq3Es0ZleU1TKtAb1jXsbhVHywwP+ktd/x2510Rq6oEGy2tbMVRsaqSWU82aUEtRRQmXNApBCloCfB9sOtP3tk0DwEHKnskAlZA8q6SCYkCYsgSQzJqyMBpCSgEYmBM2aQZmKu0ZrWdMQfWnjVpMOrbF8y5/bM+ej7I13guXPydtlnnsrCiLRszqZjhmTkGFpAzSRYxmZC0YVQJdiSc9+9u2JEp12MbqO7ur+5yAw75GnT5HS+bkfFg9zFBzilgQpCQsjk1wC2QjSv5o4u00hTN7y0uH4gWPga4HLRfe/pjM5tOjcVdJUyrY7eVNoG3GbYWMWXLi/nk/SbpvBVn8W1An6fsVSeZtXIT4jzjLbSQCK0BlZJl5gIPuvBWykZiLBdL84o5c3Ir/vOl86f4olZ7uevms59rbjpVOBUvRoOAOYGBHSdnlbKqOpUVe7bJz2Yrs3lahy2DEvkEoF3fl09xpiyvkoEWkVqwmZ/cI2D4HNuhOvKWMj1+ddcpLeEUgQHgpHLXN8/+VSvrzJKmrKfdckGys2TOUmOtPdvbL0xkZKK61UF1azncJLF9S0dWwfGsnbVq7qfzsk55FgBCywbnRM7gU0zuuWRxZ0tjO3TIr+LNLnfdcfbT7eVuXqHFOlvmPCegcnmdMcvEmxtRtXPcdSNYHjsbUS1OYvtqrOwqR0a12ISitjUjllSwfbfhX1d1X9l10vS8ezi3qfPPe56cXe62Mor7tU1OwH1QCAxXXQvs7tp2wLPR4/p552wJWD6n7YemcpFZN5FaaA2btCtz3Rbb5p2ESVsJn7ni02tPmz99L1sCzCuf8o/n/frKk29OxWNZL+XM2NGyPVtsWcWWN0LuHUrvor1J52WPnjE3+mpr0gDiw7wN24rd2VL+9eXnr+qYJMaYNB3yC9OPbX/oh/33742rElqEEmPYrU4htEZuXVfutORly6Kw2dXlefAaEhmYsQ2yJhMAhNIIB0BSMNwOcyvNDbLsJA0U/P68hQ9ceF73rBlH9pX4weqO72767mvDvQzssV1rLHU4taOJjGEv8jFXsczyOgUPMGuSIISZmSokYyGL/AFR0B7O/M5Z53xr2aeO3h89eGrwmXu3PNRf2SNuLBQjDzLDts7nQDOD9WrbF+m53ZYl9ywdUWA8niO38gr2qrmLH7zg4u6ZzUf7z1qMJvt/tO3Jn+98fnNlj6VNSfMKRe+lTQGv0CBloYh7u8IvyLLMmg1bmD0to4pVB6vmdv/VGZ9dNXfRsfzDJduqH7669607N6/fUtnjmiXnq7P5y8ar1D8C/3dZ8riaRbY6Z2a8cs6Sv1y2ctXcxcfRn6Z5Ztf/PLJzwy93vZ6vJitGGrKUrii1uwMbk2XAbNXKowZtQcutXRevnLNk1Zz6wbjj548PjSTjG/ZuenrX6y8Pbxqo5JOMDSadlaVg30blJawAqi1o7mnuuvikZStnf2rl7KXH/V9bgjwNVHf3jQ707R/oGx0YScYHKruH0/GReDwz8rZwZrue2RrO6mnuagtmLG/u6mnt7Gya3dBnnsb0/whBQfWyKCkpAAAAAElFTkSuQmCC) center/contain no-repeat; }
+.confirm, .result { border:1px solid var(--line); border-radius:.6rem; padding:.8rem 1rem; }
+.confirm p:last-child { display:flex; flex-wrap:wrap; gap:.75rem; margin-bottom:.2rem; }
+.result { font-weight:600; }
+.plain { min-height:44px; padding:0 1.1rem; border:1px solid var(--line); border-radius:22px; background:transparent; color:var(--ink); font:600 16px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; cursor:pointer; }
+.danger { background:#a3281e; border-color:#a3281e; color:#fff; }
+</style>
+</head>
+<body>
+<!-- Generated by scripts/site/build-site.py in the game's repository (plan m4-external-testflight-3); the privacy
+policy's source is docs/legal/privacy-app.md there, the player rules' docs/legal/player-rules.md. Edit there, regenerate, run scripts/site/check-site.mjs, and copy
+site/ to this repository. Loads nothing from another origin. -->
+<nav><a href="../">Hungry Mosslings</a><a href="../support/">Support</a><a href="../privacy/">Privacy</a></nav>
+<h1>Delete your Hungry Mosslings account</h1>
+<p class="lead">You can delete your account in the app, on this page, or by writing to us. It is the same on iPhone and
+Android.</p>
+<h2>In the app</h2>
+<ol>
+<li>Open Hungry Mosslings and tap your portrait on the Home screen.</li>
+<li>Tap <strong>Account</strong>.</li>
+<li>Tap <strong>Delete account</strong>, and confirm.</li>
+</ol>
+<p>Your account is deleted at once.</p>
+<h2 id="here">Without the app</h2>
+<p><strong>If you sign in with Apple or Google</strong>, sign in here with the same one. We use it only to find your account
+and delete it: this makes no account, and we ask for no name and no email address. We ask you once more before we delete
+anything.</p>
+<p id="result" class="result" role="status" tabindex="-1" hidden></p>
+<div id="ways" class="ways">
+<button type="button" id="apple" class="in in-apple"><span class="a" aria-hidden="true"></span><span>Continue with Apple</span></button>
+<button type="button" id="google" class="in in-google"><span class="g" aria-hidden="true"></span><span>Continue with Google</span></button>
+</div>
+<div id="confirm" class="confirm" role="group" aria-labelledby="question" hidden>
+<p id="question" tabindex="-1"><strong>Delete your account for good?</strong> Your account's name and its ways to sign in are
+deleted, on every device. By law, we keep its name, email and Apple or Google identifier locked away for up to 3 years. This cannot
+be undone.</p>
+<p><button type="button" id="no" class="plain">Keep my account</button>
+<button type="button" id="yes" class="plain danger">Delete my account</button></p>
+</div>
+<noscript><p>These buttons need JavaScript. You can delete the account in the app, or write to us.</p></noscript>
+<p><strong>If you sign in with a code we email you</strong>, write to
+<a href="mailto:legal@kurono.org?subject=Delete%20my%20account">legal@kurono.org</a> from your account's email address and ask us
+to delete it. We write back to that address to confirm that it is you, and then delete the account, within one month at
+most.</p>
+<h2>If you play without an account</h2>
+<p>There is no account to delete, and the records of your matches are deleted as described below. To ask for it sooner,
+write to us with your player name and the room code of each match.</p>
+<h2>What is deleted, and what is kept for a while</h2>
+<ul>
+<li><strong>Deleted with the account:</strong> its name, its email address, its ways to sign in (Apple, Google, email), its
+sign-in keys and the codes we sent to its address.</li>
+<li><strong>Kept up to 30 days:</strong> the records of matches you played, with your player name and seat; and the emails
+we sent you with a code, kept by our email provider. If you ask us to delete a match sooner, its records are then locked away
+like the rest.</li>
+<li><strong>Locked away for up to 3 years:</strong> by law, the deleted account's name, email address, Apple or Google
+identifier, internal number and dates, and how you asked. It is encrypted, our server does not hold the key, and we open it
+only if a court or an authority requires it. The sign-in keys and codes are destroyed.</li>
+<li><strong>If you asked by email:</strong> your emails, for 12 months and then locked away in the same way; and a short record
+of your request and our answer, for up to 3 years.</li>
+<li><strong>Kept by phone, not by account:</strong> reports, for 30 days; blocks between players, and our record of keeping a
+phone out of rooms with others, for up to 12 months; then all of them locked away in the same way. You can remove the blocks you made in the app's Settings.</li>
+<li><strong>On your phone:</strong> the app's own files, such as the player name you typed, until you uninstall the app. On
+an iPhone, a random identifier of the app may remain after that.</li>
+<li><strong>At Apple or Google:</strong> Hungry Mosslings may stay listed among the apps you signed in to. You can remove it
+in your Apple ID's settings, or at <a href="https://myaccount.google.com/connections">myaccount.google.com/connections</a>.</li>
+</ul>
+<p>More in our <a href="../privacy/">privacy policy</a>, sections 6 and 7.</p>
+<script>
+(function () {
+  var PAGE = "https://hungrymosslings.com/delete-account/", API = "https://api.hungrymosslings.com/meta/auth/account/deletion", KEPT = "deletion";
+  var el = function (id) { return document.getElementById(id); };
+  var token = null; // the provider's answer, in this page's memory only
+
+  function hex(bytes) { return Array.from(bytes, function (b) { return ("0" + b.toString(16)).slice(-2); }).join(""); }
+  function random() { return hex(crypto.getRandomValues(new Uint8Array(32))); }
+  function show(asking) { el("ways").hidden = asking; el("confirm").hidden = !asking; }
+  function say(words) { var r = el("result"); r.textContent = words; r.hidden = false; r.focus(); }
+
+  async function go(provider) {
+    var nonce = random(), state = random();
+    var digest = hex(new Uint8Array(await crypto.subtle.digest("SHA-256", new TextEncoder().encode(nonce))));
+    sessionStorage.setItem(KEPT, JSON.stringify({ provider: provider, nonce: nonce, state: state }));
+    var q = provider === "google"
+      ? { client_id: "985148734042-02q7b1dbeq681djl803pu4mial2cp375.apps.googleusercontent.com", redirect_uri: PAGE, response_type: "id_token", scope: "openid", prompt: "select_account", state: state, nonce: digest }
+      : { client_id: "com.hungrymosslings.web", redirect_uri: PAGE, response_type: "code id_token", response_mode: "fragment", state: state, nonce: digest };
+    var to = provider === "google" ? "https://accounts.google.com/o/oauth2/v2/auth?" : "https://appleid.apple.com/auth/authorize?";
+    location.assign(to + new URLSearchParams(q).toString().replace(/\+/g, "%20"));
+  }
+
+  function read() {
+    var answer = new URLSearchParams((location.hash || "").slice(1));
+    if (!answer.has("state") && !answer.has("id_token") && !answer.has("error")) return;
+    history.replaceState(null, "", location.pathname); // the token never stays in the address
+    var kept = null;
+    try { kept = JSON.parse(sessionStorage.getItem(KEPT)); } catch (e) { /* not this page's */ }
+    sessionStorage.removeItem(KEPT);
+    if (!kept || !kept.state || answer.get("state") !== kept.state) return say("We could not confirm who you are. Please try again.");
+    if (answer.has("error")) return say("Nothing was deleted.");
+    if (!answer.get("id_token")) return say("We could not confirm who you are. Please try again.");
+    token = { provider: kept.provider, identityToken: answer.get("id_token"), nonce: kept.nonce };
+    show(true);
+    el("question").focus();
+  }
+
+  async function erase() {
+    if (!token) return;
+    var body = JSON.stringify(token), status = 0, ok = false;
+    token = null;
+    el("yes").disabled = true;
+    try {
+      var r = await fetch(API, { method: "POST", credentials: "omit", headers: { "Content-Type": "application/json" }, body: body });
+      status = r.status;
+      ok = r.ok && (await r.json()).ok === true;
+    } catch (e) { /* said below */ }
+    el("yes").disabled = false;
+    show(false);
+    say(ok ? "Your account is deleted."
+      : status === 0 ? "We could not reach our server, so we do not know whether your account was deleted. Please try again: it will tell you."
+      : status === 404 ? "There is no Hungry Mosslings account with that sign-in. Nothing was deleted."
+      : status === 400 ? "We could not confirm who you are. Please try again."
+      : status === 429 ? "Too many tries. Please wait an hour and try again."
+      : "Your account could not be deleted. Please try again, or write to legal@kurono.org.");
+  }
+
+  el("apple").addEventListener("click", function () { return go("apple"); });
+  el("google").addEventListener("click", function () { return go("google"); });
+  el("yes").addEventListener("click", erase);
+  el("no").addEventListener("click", function () { token = null; show(false); say("Nothing was deleted."); });
+  read();
+})();
+</script>
+<footer>Hungry Mosslings is made by Kurono. Contact: <a href="mailto:legal@kurono.org">legal@kurono.org</a></footer>
+</body>
+</html>
