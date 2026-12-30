@@ -34,10 +34,15 @@ a { color:var(--gold); text-underline-offset:.2em; }
 .hero { position:relative; min-height:100vh; min-height:100svh; display:grid; align-items:start; overflow:hidden; isolation:isolate; }
 .hero > img { position:absolute; inset:0; z-index:-2; width:100%; height:100%; object-fit:cover; object-position:19% 100%; }
 .hero::after { content:""; position:absolute; inset:0; z-index:-1; background:linear-gradient(rgb(24 20 40 / .74), rgb(24 20 40 / .42) 42%, transparent 62%, transparent 84%, var(--top)); }
-.hero div { padding-top:clamp(3rem, 11svh, 7rem); text-align:center; }
+.hero div { padding-top:clamp(4.6rem, 13svh, 8rem); text-align:center; }
 h1 { font-size:clamp(3.3rem, 11vw, 7.2rem); letter-spacing:-.015em; text-shadow:0 .045em 0 rgb(26 18 32 / .85), 0 .1em .35em rgb(26 18 32 / .6); }
 .hero p { margin:1rem auto 0; max-width:25rem; font-size:clamp(1.2rem, 2.6vw, 1.5rem); font-weight:700; line-height:1.35; text-shadow:0 1px 8px rgb(20 16 32 / .9); text-wrap:balance; }
-.hero .soon { margin-top:1.5rem; max-width:none; color:var(--gold); font-weight:900; }
+.hero .soon { position:absolute; top:1.4rem; right:max(1.5rem, (100% - 68rem) / 2); margin:0; max-width:none; font-size:1.15rem; font-weight:900; color:var(--gold); }
+.go { display:flex; flex-wrap:wrap; justify-content:center; gap:.8rem; margin-top:1.7rem; }
+.b { display:inline-flex; align-items:center; justify-content:center; min-width:10.5rem; min-height:52px; padding:.5rem 1.6rem; border:2px solid var(--gold); border-radius:26px; background:linear-gradient(#4c4034,#1c1611); color:var(--cream); font-weight:800; text-decoration:none; }
+.b.quiet { border-color:rgb(248 242 226 / .55); background:rgb(29 34 48 / .6); }
+.b:hover { filter:brightness(1.15); }
+.b:active { transform:translateY(1px); }
 
 .fly { position:absolute; z-index:-1; width:7px; height:7px; border-radius:50%; background:#fff3c0; box-shadow:0 0 12px 5px rgb(255 217 107 / .6); opacity:.25; animation:fly 9s ease-in-out infinite alternate; }
 @keyframes fly { 0% { opacity:.1; } 30% { opacity:.95; } 60% { opacity:.25; } 100% { opacity:.9; transform:translate(46px,-64px); } }
@@ -72,7 +77,6 @@ section { padding-block:clamp(3.5rem, 9vw, 6.5rem); }
 .try { position:relative; isolation:isolate; padding-top:clamp(18rem, 44vw, 33rem); }
 .try > img { position:absolute; inset:0 0 auto; z-index:-2; width:100%; height:clamp(23rem, 54vw, 43rem); object-fit:cover; object-position:50% 40%; -webkit-mask:linear-gradient(transparent, #000 16%, #000 66%, transparent); mask:linear-gradient(transparent, #000 16%, #000 66%, transparent); }
 .try h2, .try .lead { text-align:center; text-shadow:0 2px 14px rgb(20 16 32 / .95); }
-.try .lead a { display:inline-block; padding:.6rem .3rem; font-weight:800; }
 .try .lead { margin:.9rem auto 0; max-width:36rem; text-wrap:balance; }
 
 footer { padding:2rem 0 3rem; border-top:1px solid rgb(248 242 226 / .16); color:var(--soft); font-size:1rem; }
@@ -83,6 +87,7 @@ footer a { color:var(--cream); }
 @media (max-width:60rem) { .hand { grid-template-columns:repeat(3,1fr); gap:1rem; } }
 @media (max-width:44rem) {
   .hero > img { object-position:15% 100%; }
+  .hero .soon { left:0; right:0; text-align:center; }
   .hand { grid-template-columns:repeat(2,1fr); }
   .trail { grid-template-columns:1fr; gap:2rem; }
   .three img { width:68px; }
@@ -97,14 +102,15 @@ footer a { color:var(--cream); }
 <header class="hero">
 <img src="art/home.webp" alt="" width="1536" height="704" fetchpriority="high">
 <i class="fly" style="left:22%;top:72%"></i><i class="fly" style="left:48%;top:66%;animation-delay:-3s"></i><i class="fly" style="left:67%;top:80%;animation-delay:-6s"></i><i class="fly" style="left:84%;top:62%;animation-delay:-1.5s"></i>
+<p class="soon">Coming soon for Android and iOS</p>
 <div class="wrap">
 <h1>Hungry Mosslings</h1>
 <p>A cosy card duel for 2 to 4 friends, in a forest at dusk.</p>
-<p class="soon">Coming soon to the App Store and Google Play</p>
+<nav class="go" aria-label="Hungry Mosslings"><a class="b" href="#look">Have a look</a><a class="b quiet" href="#testers">Already a tester?</a></nav>
 </div>
 </header>
 <main>
-<section class="play"><div class="wrap">
+<section class="play" id="look"><div class="wrap">
 <video src="art/partida.mp4" poster="art/partida.jpg" width="1280" height="588" autoplay muted loop playsinline controls aria-label="Three moments of play: Deep Breath gives two sparks, Bubble blocks a Zap, and Poof makes a Nap Tree vanish."></video>
 <p>Hazel takes a deep breath and gains two sparks. Juniper stops a Zap with a Bubble and then, poof, there goes Willow’s tree.</p>
 </div></section>
@@ -141,11 +147,12 @@ footer a { color:var(--cream); }
 </div>
 </section>
 
-<section class="try">
+<section class="try" id="testers">
 <img src="art/lobby.webp" alt="" width="1536" height="704" loading="lazy">
 <div class="wrap">
-<h2>Coming soon to the App Store and Google Play</h2>
-<p class="lead">Already a tester? Get the test version: <a href="https://testflight.apple.com/v1/app/6844447568">iPhone</a> · <a href="https://play.google.com/apps/testing/com.hungrymosslings.app">Android</a></p>
+<h2>Already a tester?</h2>
+<p class="lead">Open the test with the email you were invited with.</p>
+<nav class="go" aria-label="Already a tester?"><a class="b" href="https://testflight.apple.com/v1/app/6844447568">iPhone</a><a class="b" href="https://play.google.com/apps/testing/com.hungrymosslings.app">Android</a></nav>
 </div>
 </section>
 </main>
